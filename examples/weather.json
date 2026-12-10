@@ -1,0 +1,553 @@
+{
+  "title": "校园气象站 · Read the Weather",
+  "size": [
+    1280,
+    720
+  ],
+  "thumbnail": "media/cover.png",
+  "slides": [
+    {
+      "background": "#F7F6ED",
+      "elements": [
+        {
+          "type": "shape",
+          "shape": "rect",
+          "box": [
+            0,
+            0,
+            1280,
+            10
+          ],
+          "fill": "#236060"
+        },
+        {
+          "type": "text",
+          "text": "FIELD ENGLISH     /     校园气象站",
+          "box": [
+            72,
+            44,
+            1125,
+            42
+          ],
+          "size": 23,
+          "color": "#236060",
+          "font": "Microsoft YaHei",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "Read the\nweather",
+          "box": [
+            67,
+            157,
+            590,
+            210
+          ],
+          "size": 88,
+          "color": "#173F42",
+          "font": "Microsoft YaHei",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "How did the weather change\nfrom morning to noon?",
+          "box": [
+            72,
+            411,
+            560,
+            107
+          ],
+          "size": 34,
+          "color": "#173F42",
+          "font": "Microsoft YaHei"
+        },
+        {
+          "type": "picture",
+          "box": [
+            682,
+            140,
+            540,
+            418
+          ],
+          "src": "media/station.png"
+        },
+        {
+          "type": "shape",
+          "shape": "rect",
+          "box": [
+            73,
+            580,
+            108,
+            6
+          ],
+          "fill": "#E9A843"
+        },
+        {
+          "type": "text",
+          "text": "用两条观测记录，播报校园天气。",
+          "box": [
+            72,
+            634,
+            1140,
+            53
+          ],
+          "size": 23,
+          "color": "#236060",
+          "font": "Microsoft YaHei"
+        }
+      ]
+    },
+    {
+      "background": "#F7F6ED",
+      "elements": [
+        {
+          "type": "text",
+          "text": "LISTEN     /     观测记录",
+          "box": [
+            72,
+            44,
+            1125,
+            42
+          ],
+          "size": 23,
+          "color": "#236060",
+          "font": "Microsoft YaHei",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "What changed by noon?",
+          "box": [
+            68,
+            105,
+            1144,
+            85
+          ],
+          "size": 52,
+          "color": "#173F42",
+          "font": "Microsoft YaHei",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "Listen twice. Write the two missing readings.",
+          "box": [
+            72,
+            190,
+            1140,
+            64
+          ],
+          "size": 31,
+          "color": "#173F42",
+          "font": "Microsoft YaHei"
+        },
+        {
+          "type": "table",
+          "box": [
+            73,
+            285,
+            823,
+            237
+          ],
+          "size": 29,
+          "rows": [
+            [
+              "Time",
+              "Temperature",
+              "Weather"
+            ],
+            [
+              "08:00",
+              "18 °C",
+              "?"
+            ],
+            [
+              "12:00",
+              "?",
+              "sunny"
+            ]
+          ],
+          "weights": [
+            1,
+            1.4,
+            1.2
+          ]
+        },
+        {
+          "type": "group",
+          "box": [
+            930,
+            285,
+            280,
+            160
+          ],
+          "children": [
+            {
+              "type": "shape",
+              "shape": "rect",
+              "box": [
+                0,
+                0,
+                280,
+                160
+              ],
+              "fill": "#D8E9DD"
+            },
+            {
+              "type": "text",
+              "text": "FIELD AUDIO",
+              "box": [
+                17,
+                14,
+                246,
+                49
+              ],
+              "size": 23,
+              "color": "#173F42",
+              "font": "Microsoft YaHei",
+              "bold": true,
+              "align": "Center"
+            },
+            {
+              "type": "text",
+              "text": "Listen for a number\nand a weather word.",
+              "box": [
+                12,
+                64,
+                256,
+                81
+              ],
+              "size": 21,
+              "color": "#173F42",
+              "font": "Microsoft YaHei",
+              "align": "Center"
+            }
+          ]
+        },
+        {
+          "type": "audio",
+          "box": [
+            990,
+            471,
+            147,
+            68
+          ],
+          "src": "media/forecast.mp3"
+        },
+        {
+          "type": "text",
+          "text": "08:00  windy      •      12:00  24 °C",
+          "box": [
+            72,
+            553,
+            1080,
+            70
+          ],
+          "size": 34,
+          "color": "#A65C27",
+          "font": "Microsoft YaHei",
+          "bold": true,
+          "click": 1
+        },
+        {
+          "type": "text",
+          "text": "先听录音填写表格，再点击空白处核对。",
+          "box": [
+            72,
+            634,
+            1140,
+            53
+          ],
+          "size": 23,
+          "color": "#236060",
+          "font": "Microsoft YaHei"
+        }
+      ]
+    },
+    {
+      "activity": {
+        "type": "classify",
+        "groups": [
+          {
+            "name": "Weather words",
+            "items": [
+              "sunny",
+              "windy",
+              "cloudy"
+            ]
+          },
+          {
+            "name": "Things to take",
+            "items": [
+              "a hat",
+              "a jacket",
+              "an umbrella"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "activity": {
+        "type": "match",
+        "pairs": [
+          [
+            "strong wind",
+            "a kite"
+          ],
+          [
+            "bright sun",
+            "a hat"
+          ],
+          [
+            "heavy rain",
+            "an umbrella"
+          ]
+        ],
+        "distractors": [
+          "a notebook"
+        ]
+      }
+    },
+    {
+      "activity": {
+        "type": "gap",
+        "sentences": [
+          [
+            "At eight, it was ",
+            {
+              "answer": "windy"
+            },
+            "."
+          ],
+          [
+            "At noon, it was ",
+            {
+              "answer": "sunny"
+            },
+            "."
+          ]
+        ],
+        "distractors": [
+          "snowy"
+        ]
+      }
+    },
+    {
+      "activity": {
+        "type": "competition",
+        "prompt": "Tap only weather words.",
+        "correct": [
+          "sunny",
+          "rainy",
+          "windy",
+          "cloudy",
+          "snowy",
+          "foggy"
+        ],
+        "incorrect": [
+          "jacket",
+          "hat",
+          "notebook",
+          "bottle"
+        ],
+        "difficulty": "Medium"
+      }
+    },
+    {
+      "background": "#F7F6ED",
+      "elements": [
+        {
+          "type": "text",
+          "text": "WATCH     /     温度记录",
+          "box": [
+            72,
+            44,
+            1125,
+            42
+          ],
+          "size": 23,
+          "color": "#236060",
+          "font": "Microsoft YaHei",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "Follow the temperature",
+          "box": [
+            68,
+            105,
+            1144,
+            85
+          ],
+          "size": 52,
+          "color": "#173F42",
+          "font": "Microsoft YaHei",
+          "bold": true
+        },
+        {
+          "type": "video",
+          "box": [
+            72,
+            220,
+            720,
+            405
+          ],
+          "src": "media/warming.mp4"
+        },
+        {
+          "type": "text",
+          "text": "1. Read the start and\n    end temperatures.\n\n2. How much warmer\n    did it get?",
+          "box": [
+            840,
+            237,
+            386,
+            290
+          ],
+          "size": 30,
+          "color": "#173F42",
+          "font": "Microsoft YaHei"
+        },
+        {
+          "type": "text",
+          "text": "It rose by 6 °C.",
+          "box": [
+            840,
+            527,
+            385,
+            72
+          ],
+          "size": 32,
+          "color": "#A65C27",
+          "font": "Microsoft YaHei",
+          "bold": true,
+          "click": 1
+        },
+        {
+          "type": "text",
+          "text": "播放 6 秒观测短片。点击空白处揭示温差。",
+          "box": [
+            72,
+            634,
+            1140,
+            53
+          ],
+          "size": 23,
+          "color": "#236060",
+          "font": "Microsoft YaHei"
+        }
+      ]
+    },
+    {
+      "background": "#F7F6ED",
+      "elements": [
+        {
+          "type": "text",
+          "text": "SPEAK     /     校园午间播报",
+          "box": [
+            72,
+            44,
+            1125,
+            42
+          ],
+          "size": 23,
+          "color": "#236060",
+          "font": "Microsoft YaHei",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "Give a 20-second forecast",
+          "box": [
+            68,
+            105,
+            1144,
+            85
+          ],
+          "size": 52,
+          "color": "#173F42",
+          "font": "Microsoft YaHei",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "Work with a partner. One person reports. The other checks the evidence.",
+          "box": [
+            72,
+            188,
+            1130,
+            90
+          ],
+          "size": 30,
+          "color": "#173F42",
+          "font": "Microsoft YaHei"
+        },
+        {
+          "type": "shape",
+          "shape": "rect",
+          "box": [
+            72,
+            318,
+            686,
+            245
+          ],
+          "fill": "#DCEAE0"
+        },
+        {
+          "type": "text",
+          "text": "At eight, it was …\nBy noon, it was …\nFor the afternoon, take …",
+          "box": [
+            103,
+            349,
+            627,
+            170
+          ],
+          "size": 36,
+          "color": "#173F42",
+          "font": "Microsoft YaHei",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "Your checklist",
+          "box": [
+            827,
+            324,
+            386,
+            62
+          ],
+          "size": 33,
+          "color": "#173F42",
+          "font": "Microsoft YaHei",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "text": "Two times\nTwo weather words\nOne practical tip",
+          "box": [
+            827,
+            396,
+            386,
+            163
+          ],
+          "size": 28,
+          "color": "#173F42",
+          "font": "Microsoft YaHei"
+        },
+        {
+          "type": "text",
+          "text": "同伴互评后交换角色，再播报一次。",
+          "box": [
+            72,
+            634,
+            1140,
+            53
+          ],
+          "size": 23,
+          "color": "#236060",
+          "font": "Microsoft YaHei"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "希沃白板课件"
+  short_description: "直接制作带点击动画、音视频和可判题课堂互动的 ENBX 课件"
+  default_prompt: "请使用 $seewo-enbx，根据我的教学目标直接生成可编辑的希沃白板课件。"
